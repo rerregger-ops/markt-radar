@@ -239,6 +239,36 @@
           "url": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "scores": {
+        "tech": 2.0,
+        "rohstoffe": 2.2,
+        "waehrungen": -0.8,
+        "krypto": -2.8,
+        "industrie": 1.2
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Huthi-Angriffe auf saudische Energieanlagen abgewehrt",
+          "reason": "Die Eskalation am Roten Meer und direkte Angriffe auf saudi-arabische Infrastruktur erhöhen die geopolitische Risikoprämie für die Ölmärkte signifikant.",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5"
+        },
+        {
+          "sector": "Tech",
+          "title": "US-Online-Umsätze am Black Friday steigen um 11 Prozent auf Rekordwert",
+          "reason": "Ein Rekordvolumen von 13,1 Milliarden US-Dollar im US-Online-Handel belegt eine robuste Konsumnachfrage und stützt die Stimmung im Technologiesektor.",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNTJIWUpidWRfdHdlYTBGRHFseHBGSm9rQnVTNzBfSGhZQnBnUFJFRVE2TDlCM3JSNEpieHJISnBhNDVsODZxYTktRjRrLVc1OFB1VnhWd0h4UktMa0JwSzBQdGlsUFU1RnRJWFdXMVJUWnBxcVdkdjltS1kyajFpSHE3RkhCZFM4aVlIQkJBVGFWWU9jblFFUXB1bGg3UlZ6SU85VTh2R09KWGNKWnBfZ3BjdnZXZ0FXdWx5UUZsSVBwUzNvSVFGaTZvZURqTnVIWGow?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Trump-verbundener Token WLFI bricht um über 50 Prozent ein",
+          "reason": "Der dramatische Kursrutsch des prominenten Tokens schürt Verunsicherung und drückt die Marktstimmung im ohnehin vorsichtigen Krypto-Segment weiter ins Minus.",
+          "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
+        }
+      ]
     }
   ]
 }
