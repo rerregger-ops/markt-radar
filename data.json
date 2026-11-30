@@ -269,6 +269,36 @@
           "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "scores": {
+        "tech": 3.2,
+        "rohstoffe": -2.5,
+        "waehrungen": 0.0,
+        "krypto": 2.8,
+        "industrie": 2.1
+      },
+      "top_news": [
+        {
+          "sector": "Tech",
+          "title": "Gerüchte um Mega-Fusion von Tesla und SpaceX sorgen für Markteuphorie",
+          "reason": "Ein möglicher Zusammenschluss der beiden Musk-Konzerne zu einem 3,4-Billionen-Dollar-Giganten beflügelt die Tech- und Industriestimmung massiv.",
+          "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreis steuert auf ersten Monatsverlust zu – Uneinigkeit bei OPEC+",
+          "reason": "Steigende Nahost-Exporte sowie wachsende Risse und mangelnde Einigung innerhalb der OPEC+ belasten die Ölpreise spürbar.",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Bitcoin klettert über 60.000 Dollar im Fahrwasser einer Tech-Erholung",
+          "reason": "Der weltweite Aufschwung im Tech- und KI-Sektor zieht den Kryptomarkt mit nach oben und drückt die Krypto-Leitwährung wieder über wichtige Schwellen.",
+          "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"
+        }
+      ]
     }
   ]
 }
