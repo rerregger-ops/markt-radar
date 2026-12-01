@@ -299,6 +299,36 @@
           "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "scores": {
+        "tech": 2.0,
+        "rohstoffe": 2.5,
+        "waehrungen": 1.0,
+        "krypto": 1.5,
+        "industrie": 0.5
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreis legt durch Nahost-Spannungen und Rekordnachfrage in Asien zu",
+          "reason": "Sorgen vor Lieferausfällen im Nahen Osten sowie asiatische Rekordimporte stützen die Preise und drängen Sorgen über ein globales Überangebot vorerst in den Hintergrund.",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1pjbVE1Uk82SDN1by1Iamp2U0JmR0lXb0lDRkpuQnVjSzljeVlhNF9mYVZFSFFaOEI4Q0NlWDRyM0xBVVc5eGtVblA0bkhndUk5YThtZHdTSTcyMW1oTVQ0WXhyTWU1RG9nd0REd3diQmxTcFhDOGs0Y1hMVVRRUDNSQjIxSlhXWEZ0QkFoUEQzN3dRS2N1eHY4cVN0Z1VEaU1yeDNZNlhfZjFQcmhnbG1Pd0UyT28?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Bitcoin erobert 60.000 Dollar zurück nach Entwarnung bei KI-Verschlüsselungsrisiken",
+          "reason": "Befürchtungen über eine Bedrohung von Blockchain-Verschlüsselungen durch künstliche Intelligenz erwiesen sich als unbegründet, was Krypto-Werten Auftrieb verlieh.",
+          "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical"
+        },
+        {
+          "sector": "Tech",
+          "title": "Rallye bei Cybersecurity-Aktien und Erholung im Halbleitersektor",
+          "reason": "Starke Zuwächse bei IT-Sicherheitsanbietern und eine Fortsetzung der Erholung im Chipsektor stabilisieren das Sentiment der Tech-Anleger.",
+          "url": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html"
+        }
+      ]
     }
   ]
 }
