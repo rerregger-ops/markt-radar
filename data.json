@@ -359,6 +359,36 @@
           "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "scores": {
+        "tech": -1.2,
+        "rohstoffe": 3.8,
+        "waehrungen": 2.5,
+        "krypto": -3.5,
+        "industrie": 1.2
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise steigen den dritten Tag in Folge wegen Angriffen und Versorgungsängsten im Golf",
+          "reason": "Anhaltende Angriffe auf Frachtschiffe im Golf sowie iranische Drohungen gegen Energieanlagen treiben die Rohölpreise aufgrund akuter Angebotssorgen deutlich an.",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Bitcoin stürzt unter 58.000 Dollar wegen Zinssorgen und Trump-Media-Kreditsicherheiten",
+          "reason": "Spekulationen über eine Zinserhöhung der Fed um 50 Basispunkte und Verkaufsrechte an als Kreditsicherheit hinterlegten Bitcoins setzen den Kryptomarkt massiv unter Verkaufsdruck.",
+          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+        },
+        {
+          "sector": "Währungen",
+          "title": "Liquidität verknappt sich und US-Dollar-Index legt kräftig zu",
+          "reason": "Zunehmende globale Spannungen und Liquiditätsengpässe treiben Anleger in den sicheren Hafen US-Dollar und stärken die Währung spürbar.",
+          "url": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying"
+        }
+      ]
     }
   ]
 }
