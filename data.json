@@ -389,6 +389,36 @@
           "url": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying"
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "scores": {
+        "tech": 1.5,
+        "rohstoffe": -2.2,
+        "waehrungen": 0.5,
+        "krypto": -3.5,
+        "industrie": 1.0
+      },
+      "top_news": [
+        {
+          "sector": "Krypto",
+          "title": "Metaplanet erwägt Verkauf von Bitcoin im Wert von 400 Mio. Dollar",
+          "reason": "Der radikale Strategiewechsel des prominenten institutionellen Halters und die Abkehr vom 100.000-BTC-Ziel belasten die Krypto-Märkte spürbar.",
+          "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target"
+        },
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise fallen weiter durch starkes US-Angebot",
+          "reason": "Die steigende US-Förderung gleicht Ausfälle durch Nahost-Konflikte mehr als aus und sorgt für anhaltenden Abwärtsdruck bei den Rohölnotierungen.",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5"
+        },
+        {
+          "sector": "Tech",
+          "title": "Spekulationen über Mega-Fusion von Tesla und SpaceX",
+          "reason": "Berichte über beschleunigte Verhandlungen einer Fusion der beiden Musk-Konzerne bewegen den Markt, wenngleich Teslas Führung formelle Einigungen dementiert.",
+          "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+        }
+      ]
     }
   ]
 }
