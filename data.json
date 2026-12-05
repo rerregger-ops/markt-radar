@@ -419,6 +419,36 @@
           "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "scores": {
+        "tech": -2.5,
+        "rohstoffe": -1.5,
+        "waehrungen": -0.5,
+        "krypto": -4.5,
+        "industrie": 0.5
+      },
+      "top_news": [
+        {
+          "sector": "Krypto",
+          "title": "Bitcoin bricht unter 42.000 Dollar ein – Schockwelle aus Margin Calls erschüttert den Markt",
+          "reason": "Der drastische Kurssturz bringt gehebelte Positionen sowie kreditbesicherte Unternehmen in akute Bedrängnis und löst eine Kaskade von Liquidierungen aus.",
+          "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+        },
+        {
+          "sector": "Tech",
+          "title": "KI-Aktien unter Abgabedruck wegen Zweifeln am OpenAI-Wachstum",
+          "reason": "Wachsende Skepsis hinsichtlich des weiteren Wachstumstempos von OpenAI und anhaltende Schwäche bei Flaggschiffen wie Nvidia belasten den Tech-Sektor spürbar.",
+          "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html"
+        },
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise geraten nach schwachen US-Arbeitsmarktdaten und Lageraufbau unter Druck",
+          "reason": "Schwächelnde Beschäftigungsdaten in den USA und überraschend gestiegene Rohölbestände nähren Konjunktursorgen und dämpfen die globale Nachfrageerwartung.",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5"
+        }
+      ]
     }
   ]
 }
