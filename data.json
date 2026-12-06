@@ -449,6 +449,36 @@
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5"
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "scores": {
+        "tech": -2.5,
+        "rohstoffe": 1.5,
+        "waehrungen": 0.5,
+        "krypto": -4.5,
+        "industrie": 1.5
+      },
+      "top_news": [
+        {
+          "sector": "Krypto",
+          "title": "Krypto-Crash durch Panik vor quanten- und KI-bedingtem Entschlüsselungsrisiko",
+          "reason": "Berichte über angebliche KI- und mathematische Durchbrüche beim Brechen elliptischer Kurven-Kryptografie lösten einen massiven Ausverkauf bei Bitcoin und Altcoins aus.",
+          "url": "https://investinglive.com/cryptocurrency/it-s-all-coming-undone-in-crypto-as-the-cryptographic-crash-continues/"
+        },
+        {
+          "sector": "Tech",
+          "title": "Nvidia-Aktie stürzt nach OpenAI-Befürchtungen und politischem Druck ab",
+          "reason": "Wachsende Sorgen um KI-Geschäftsmodelle sowie Jensen Huangs Anhörung in Washington drücken den Tech-Schwerpunkt spürbar ins Minus.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors"
+        },
+        {
+          "sector": "Rohstoffe",
+          "title": "Tanker vor den VAE attackiert – Geopolitische Risikoprämie für Öl steigt",
+          "reason": "Der Beschuss eines Öltankers vor Fujairah und zunehmende Spannungen am Persischen Golf erhöhen das Risiko von Lieferunterbrechungen auf den Energiemärkten.",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5"
+        }
+      ]
     }
   ]
 }
