@@ -479,6 +479,36 @@
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5"
         }
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "scores": {
+        "tech": -1.2,
+        "rohstoffe": 3.4,
+        "waehrungen": -0.2,
+        "krypto": -3.5,
+        "industrie": -1.6
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Eskalation im Nahen Osten treibt Ölpreise nach Angriffen auf Tanker",
+          "reason": "Militärische Zwischenfälle an der Straße von Hormus und Huthi-Angriffe schüren akute Versorgungsängste und treiben die Energiepreise nach oben.",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5"
+        },
+        {
+          "sector": "Tech",
+          "title": "NSA veranlasst Stopp von KI-Kryptographie-Forschung bei führenden Tech-Konzernen",
+          "reason": "Sicherheitsbedenken der US-Regierung bremsen die KI-Entwicklung bei OpenAI, Google und Anthropic aus und sorgen für regulatorische Verunsicherung im Tech-Sektor.",
+          "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Milliardenverschiebungen bei Binance nach Panik um KI-Gefahren für Blockchain-Verschlüsselung",
+          "reason": "Sorgen über Durchbrüche in KI- und Quantenforschung erschüttern das Vertrauen in kryptografische Grundlagen und führten zu den stärksten wöchentlichen Verlusten seit Jahren.",
+          "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings"
+        }
+      ]
     }
   ]
 }
