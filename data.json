@@ -509,6 +509,36 @@
           "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings"
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "scores": {
+        "tech": 0.5,
+        "rohstoffe": -2.0,
+        "waehrungen": -0.8,
+        "krypto": -3.5,
+        "industrie": 0.8
+      },
+      "top_news": [
+        {
+          "sector": "Krypto",
+          "title": "Massive Volatilität und Notverkäufe erschüttern Krypto-Markt",
+          "reason": "Die Bitcoin-Volatilität hat das Niveau des FTX-Kollapses übertroffen, während Kreditausfälle und Ängste vor kryptografischen Risiken Notverkäufe erzwingen.",
+          "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html"
+        },
+        {
+          "sector": "Tech",
+          "title": "Chinas Handelsüberschuss erreicht Rekordhoch dank globaler KI-Nachfrage",
+          "reason": "Ein historischer Überschuss von 1,16 Billionen US-Dollar unterstreicht den anhaltenden weltweiten Investitionsboom in Künstliche Intelligenz und Elektronikkomponenten.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5"
+        },
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise fallen um rund zwei Prozent bei gemischtem Angebot",
+          "reason": "Verschiebungen im globalen Angebot und die bevorstehende Zinsentscheidung belasten die Rohölmärkte und drücken die Notierungen spürbar nach unten.",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5"
+        }
+      ]
     }
   ]
 }
