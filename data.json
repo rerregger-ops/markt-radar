@@ -539,6 +539,36 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5"
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "scores": {
+        "tech": -0.5,
+        "rohstoffe": 0.8,
+        "waehrungen": 0.6,
+        "krypto": -0.4,
+        "industrie": -1.2
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Houthi-Angriff auf Riad schürt Versorgungs- und Transportrisiken",
+          "reason": "Der Angriff auf das Wahrzeichen der saudischen Hauptstadt verdeutlicht anhaltende geopolitische Risiken für Transportwege und Förderinfrastruktur im Nahen Osten.",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5"
+        },
+        {
+          "sector": "Tech",
+          "title": "US-Kongress erwägt neue Chip-Restriktionen gegen China",
+          "reason": "Neue Technologiebeschränkungen im US-Verteidigungsetat drohen die globalen Halbleiter-Lieferketten und Absatzmärkte weiter zu belasten.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5"
+        },
+        {
+          "sector": "Industrie",
+          "title": "Nahost-Sperren zwingen Airlines zu Millionen Umwegkilometern",
+          "reason": "Geopolitische Sperrungen im iranischen Luftraum treiben Kerosin- und Betriebskosten der Luftfahrtindustrie massiv in die Höhe.",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWt3Q01BamhHUXc3Q1d5TFFxRTJxSWljYUtLSDlPSEU0UkhqcVFRczA5cFRjalNPMlNRV3V1RnRhMC1CSFFrVjVKY0hWYmZyalhDY2JzT1JaODdSQlp6TmRNNTJrdURiNHdwcVJSSmotak1jZHRITHJEUVJXaFpRR3FNWTNENGJEQmNNaF9IckRBM2FvMmN5VXI5ako5Ykl1UmtzbmthVUNNM3JQcl91RzYtWUVlZk1lUk1NSVRoR3lwTVQzMlNvZ0ZpWQ?oc=5"
+        }
+      ]
     }
   ]
 }
