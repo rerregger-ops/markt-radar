@@ -569,6 +569,36 @@
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWt3Q01BamhHUXc3Q1d5TFFxRTJxSWljYUtLSDlPSEU0UkhqcVFRczA5cFRjalNPMlNRV3V1RnRhMC1CSFFrVjVKY0hWYmZyalhDY2JzT1JaODdSQlp6TmRNNTJrdURiNHdwcVJSSmotak1jZHRITHJEUVJXaFpRR3FNWTNENGJEQmNNaF9IckRBM2FvMmN5VXI5ako5Ykl1UmtzbmthVUNNM3JQcl91RzYtWUVlZk1lUk1NSVRoR3lwTVQzMlNvZ0ZpWQ?oc=5"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "scores": {
+        "tech": -1.8,
+        "rohstoffe": -1.2,
+        "waehrungen": 1.2,
+        "krypto": -2.7,
+        "industrie": -1.0
+      },
+      "top_news": [
+        {
+          "sector": "Währungen",
+          "title": "US-Notenbank Fed überrascht mit falkenhaftem Zinsschritt",
+          "reason": "Die Federal Reserve hebt die Zinsen um 25 Basispunkte an und signalisiert anhaltende Straffung, was den US-Dollar stärkt und Risikoanlagen weltweit unter Druck setzt.",
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+        },
+        {
+          "sector": "Tech",
+          "title": "Baustopp bei 45-Milliarden-Dollar-Rechenzentrum für Anthropic belastet Märkte",
+          "reason": "Die Unterbrechung des milliardenschweren KI-Infrastrukturprojekts in Großbritannien dämpft die Euphorie rund um künstliche Intelligenz und zieht Technologiewerte nach unten.",
+          "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower"
+        },
+        {
+          "sector": "Industrie",
+          "title": "US-Repräsentantenhaus beschließt weitreichendes Verbot chinesischer Fahrzeuge bis 2042",
+          "reason": "Das Gesetz verschärft den Handels- und Technologiekonflikt mit China drastisch und zwingt die globale Automobilindustrie zur Neuausrichtung ihrer Lieferketten.",
+          "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html"
+        }
+      ]
     }
   ]
 }
