@@ -599,6 +599,36 @@
           "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html"
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "scores": {
+        "tech": -2.5,
+        "rohstoffe": -2.2,
+        "waehrungen": -0.8,
+        "krypto": -2.8,
+        "industrie": -1.5
+      },
+      "top_news": [
+        {
+          "sector": "Tech",
+          "title": "Abverkauf bei KI-Aktien treibt Anleger in sichere Anleihehäfen",
+          "reason": "Zunehmende Skepsis und regulatorische sowie infrastrukturelle Bedenken belasten führende Technologietitel und lösen Umschichtungen in Staatsanleihen aus.",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5"
+        },
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise brechen nach US-Resolution zu Iran und Machtwechsel in Israel ein",
+          "reason": "Die Aussicht auf Deeskalation im Nahen Osten verringert die geopolitische Risikoprämie im Rohölmarkt spürbar.",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Sicherheitswarnung für Ledger-Hardware-Wallets schürt Unsicherheit",
+          "reason": "Berichte über gestohlene Bitcoins und Sicherheitsrisiken bei älteren Hardware-Wallets belasten das Anlegervertrauen im Kryptosektor.",
+          "url": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins"
+        }
+      ]
     }
   ]
 }
