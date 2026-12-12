@@ -629,6 +629,36 @@
           "url": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins"
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "scores": {
+        "tech": 2.5,
+        "rohstoffe": -3.0,
+        "waehrungen": 0.5,
+        "krypto": -1.0,
+        "industrie": 0.5
+      },
+      "top_news": [
+        {
+          "sector": "Tech",
+          "title": "Wall Street und Tech erholen sich dank fallender Ölpreise",
+          "reason": "Ein Nachlassen des Verkaufsdrucks bei Technologiewerten und sinkende Energiepreise sorgten für Kursgewinne an den US-Märkten.",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5"
+        },
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise brechen nach politischen Entwicklungen ein",
+          "reason": "Ein US-Kongressvotum zur Begrenzung von Iran-Eskalationen und Israels Regierungswechsel dämpfen geopolitische Risikoprämien drastisch.",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
+        },
+        {
+          "sector": "Währungen",
+          "title": "US-Senat steht vor Haushaltsdeal zur Abwendung eines Shutdowns",
+          "reason": "Die erwartete Einigung über die Ausgaben nimmt akuten fiskalischen Stress vom Dollar und stützt die wirtschaftliche Stabilität.",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5"
+        }
+      ]
     }
   ]
 }
