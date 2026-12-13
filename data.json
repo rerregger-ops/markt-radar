@@ -659,6 +659,36 @@
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5"
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "scores": {
+        "tech": -1.8,
+        "rohstoffe": 2.2,
+        "waehrungen": 0.8,
+        "krypto": -0.6,
+        "industrie": 0.4
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Huthi greifen Hafen von Dschidda und saudi-arabische Ölpipeline an",
+          "reason": "Militärische Angriffe auf kritische saudische Energie- und Logistikinfrastruktur schüren geopolitische Risiken und sorgen für Aufwärtsdruck auf die Ölpreise.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5"
+        },
+        {
+          "sector": "Tech",
+          "title": "Sorgen um KI-Finanzierung und falkenhafte Fed belasten Technologiewerte",
+          "reason": "Die Kombination aus hohen Zinsaussichten der US-Notenbank und wachsender Skepsis bezüglich der Rentabilität massiver KI-Investitionen drückt auf die Kurse der Tech-Giganten.",
+          "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html"
+        },
+        {
+          "sector": "Industrie",
+          "title": "Trump plant Handelsabkommen mit Vietnam und Spitzentreffen mit Xi",
+          "reason": "Neue bilaterale Handelsabkommen und diplomatische Annäherungen zwischen den USA und China stützen globale Industrie- und Lieferkettenperspektiven.",
+          "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+        }
+      ]
     }
   ]
 }
