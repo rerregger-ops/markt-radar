@@ -689,6 +689,36 @@
           "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "scores": {
+        "tech": -1.0,
+        "rohstoffe": 1.8,
+        "waehrungen": 0.8,
+        "krypto": -0.3,
+        "industrie": -0.8
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise erholen sich von Viermonatstiefs nach neuen Huthi-Drohungen",
+          "reason": "Geopolitische Risiken und die Angst vor Versorgungsunterbrechungen im Nahen Osten treiben die Energiepreise wieder nach oben.",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5"
+        },
+        {
+          "sector": "Währungen",
+          "title": "US-Dollar legt vor Flut an Zentralbankentscheidungen zu",
+          "reason": "Händler suchen im Vorfeld entscheidender Zinssitzungen Schutz im Dollar, was die globale FX-Dynamik und Zinserwartungen maßgeblich bestimmt.",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1ZuUGYwSEtEc3d3RUtreXp1YmpsSEZWYzUxT0p2azQ2Sm5PVWdZR3pPUmlOR3ZZMVJORGF4N3BfZXBQTWVrRmo3Zk1xeEVYQTF1WTlzTTA5WXFSYzdpLU9xUnJLTXVSUWlaUF9ObHZwVlZndm9LTDlXTmFrTlVuS1o0X3dscGZ1OEk5c1NPRHVuT29qN1ZFT1dUNkx2VkVaT1ZEOTd4SGdEdlE?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Bitcoin-ETFs verzeichnen erste Wochenzuflüsse nach siebenwöchiger Durststrecke",
+          "reason": "Frische Zuflüsse in Höhe von 571 Millionen US-Dollar beenden den wochenlangen Abwärtstrend und stützen das fragile Vertrauen institutioneller Anleger.",
+          "url": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
     }
   ]
 }
