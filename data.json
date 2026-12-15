@@ -719,6 +719,36 @@
           "url": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "scores": {
+        "tech": 0.5,
+        "rohstoffe": -1.8,
+        "waehrungen": 2.1,
+        "krypto": -3.2,
+        "industrie": -2.0
+      },
+      "top_news": [
+        {
+          "sector": "Krypto",
+          "title": "Bitcoin fällt unter 45.000 US-Dollar infolge anhaltender Dollar-Stärke",
+          "reason": "Der starke US-Dollar und zusätzliche negative Signale aus China belasten den Kryptosektor erheblich und lösen Verkaufsdruck aus.",
+          "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
+        },
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise verharren nahe 4-Monats-Tiefs angesichts erwarteter Angebotsüberschüsse",
+          "reason": "Prognostizierte Überschüsse auf dem weltweiten Ölmarkt dämpfen die Preise nachhaltig trotz anhaltender geopolitischer Spannungen im Nahen Osten.",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5"
+        },
+        {
+          "sector": "Industrie",
+          "title": "Boeing streicht über 800 weitere Stellen im US-Bundesstaat Washington",
+          "reason": "Der Flugzeugbauer setzt seinen massiven Sparkurs und Stellenabbau im Verkehrsflugzeugbereich fort, was die anhaltenden industriellen Belastungen widerspiegelt.",
+          "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
+        }
+      ]
     }
   ]
 }
