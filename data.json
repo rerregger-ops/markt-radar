@@ -749,6 +749,36 @@
           "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "scores": {
+        "tech": 0.8,
+        "rohstoffe": -2.2,
+        "waehrungen": 1.2,
+        "krypto": -3.5,
+        "industrie": -0.7
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise fallen durch Nachfragesorgen auf Vier-Monats-Tief",
+          "reason": "Sorgen über eine schwächelnde weltweite Konjunktur überwiegen geopolitische Risiken bei den Lieferketten und drücken die Energiepreise deutlich nach unten.",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Bitcoin fällt unter 45.000 Dollar bei anhaltenden ETF-Abflüssen",
+          "reason": "Starke Kapitalabflüsse aus Spot-ETFs und ein erstarkender US-Dollar setzen den Kryptomarkt massiv unter Verkaufsdruck.",
+          "url": "https://investinglive.com/cryptocurrency/strategy-has-cut-its-bitcoin-floor-but-the-bitcoin-price-has-fallen-faster/"
+        },
+        {
+          "sector": "Währungen",
+          "title": "US-Erzeugerpreise signalisieren anhaltenden Inflationstrend",
+          "reason": "Der anhaltende Teuerungsdruck hält Erwartungen an eine restriktive Fed-Geldpolitik wach und stärkt den US-Dollar gegenüber anderen Währungen.",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZDBXM09LSE5KNmtFLXVoOE55N08zcmFqRW1jVTh5eTl2bUZiZkFrZzZiVmJhdWNZRkp0NDVHWnJVdTdlMEhObVhXNFJXWlVMQkt6cTh5T0dqQUhqMEFQSDIxTElRX1N3bEZvSkdlUTZUbllfLWZoLXctYWozMFZKeTVjZ0NxVmdtY1EtbEF4YUV1QmVPdlpWTThpR3FsSkVwaHlINXBhUQ?oc=5"
+        }
+      ]
     }
   ]
 }
