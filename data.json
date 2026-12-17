@@ -779,6 +779,36 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZDBXM09LSE5KNmtFLXVoOE55N08zcmFqRW1jVTh5eTl2bUZiZkFrZzZiVmJhdWNZRkp0NDVHWnJVdTdlMEhObVhXNFJXWlVMQkt6cTh5T0dqQUhqMEFQSDIxTElRX1N3bEZvSkdlUTZUbllfLWZoLXctYWozMFZKeTVjZ0NxVmdtY1EtbEF4YUV1QmVPdlpWTThpR3FsSkVwaHlINXBhUQ?oc=5"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "scores": {
+        "tech": 0.8,
+        "rohstoffe": 3.4,
+        "waehrungen": -1.2,
+        "krypto": -0.8,
+        "industrie": 0.5
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreis klettert nach Drohnenangriffen auf Tanker im Nahen Osten um 3 %",
+          "reason": "Angriffe auf Öltanker nahe Basra und ein überraschender Rückgang der US-Rohöllagerbestände schüren akute Versorgungsängste und treiben die Energiepreise massiv an.",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5"
+        },
+        {
+          "sector": "Tech",
+          "title": "TSMC plant gigantischen Ausbau in Texas für 22,6 Milliarden Dollar",
+          "reason": "Die massive Halbleiter-Investition stützt die Chip-Lieferketten in den USA und verleiht der Tech-Branche inmitten geopolitischer Spannungen Rückenwind.",
+          "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html"
+        },
+        {
+          "sector": "Währungen",
+          "title": "Bank of England signalisiert Zinserhöhung trotz drohender Konjunkturabkühlung",
+          "reason": "Die Aussicht auf straffere Geldpolitik bei gleichzeitigem Wirtschaftsabschwung sorgt für Unsicherheit an den Devisenmärkten und belastet das Pfund.",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkRiTDNZWG5zX3BGVm9TTmh0MVRDVmdTZjR0LTQ5YVVVRjdaWF8wOE5EZjlBYnlBUW1EZURVenpZal9RTmk2YzlTMVpOWGZrRi12Sk5IOXZPOXhIYlBwdVVZX29lTTV6YmRKSkx4Vnc2WGVudlJEZndwd3MwNDY5UG9aRkVEeG5oZThndjVwOW9aQlNRcGdNeHhtUWdOei1ObUE?oc=5"
+        }
+      ]
     }
   ]
 }
