@@ -809,6 +809,36 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkRiTDNZWG5zX3BGVm9TTmh0MVRDVmdTZjR0LTQ5YVVVRjdaWF8wOE5EZjlBYnlBUW1EZURVenpZal9RTmk2YzlTMVpOWGZrRi12Sk5IOXZPOXhIYlBwdVVZX29lTTV6YmRKSkx4Vnc2WGVudlJEZndwd3MwNDY5UG9aRkVEeG5oZThndjVwOW9aQlNRcGdNeHhtUWdOei1ObUE?oc=5"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "scores": {
+        "tech": 3.2,
+        "rohstoffe": 3.5,
+        "waehrungen": 0.2,
+        "krypto": -3.2,
+        "industrie": 0.8
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise steigen durch Tanker-Angriffe im Nahen Osten",
+          "reason": "Angriffe des Iran auf mehrere Öltanker in der Straße von Hormus heben die Risikoprämie kräftig an und treiben die Rohölpreise um rund 5 % in die Höhe.",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5"
+        },
+        {
+          "sector": "Tech",
+          "title": "Micron übertrifft Erwartungen dank anhaltendem KI-Boom",
+          "reason": "Eine mehrfache Umsatzsteigerung getrieben durch massive Nachfrage nach Speicherchips für KI-Anwendungen beflügelt die Stimmung im gesamten Technologiesektor.",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Rekord-Wetten gegen Bitcoin-ETFs wegen Quantencomputer-Sorgen",
+          "reason": "JPMorgan meldet ein Allzeithoch bei Short-Positionen auf Bitcoin-ETFs, da Investoren zunehmend Angst vor potenziellen Sicherheitsrisiken durch Quantenverschlüsselung haben.",
+          "url": "https://investinglive.com/cryptocurrency/bitcoin-etf-short-interest-hits-a-record-as-quantum-fears-deepen-jpmorgan-says/"
+        }
+      ]
     }
   ]
 }
