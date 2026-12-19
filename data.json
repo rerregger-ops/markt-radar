@@ -839,6 +839,36 @@
           "url": "https://investinglive.com/cryptocurrency/bitcoin-etf-short-interest-hits-a-record-as-quantum-fears-deepen-jpmorgan-says/"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "scores": {
+        "tech": 2.0,
+        "rohstoffe": 3.5,
+        "waehrungen": 0.2,
+        "krypto": 1.5,
+        "industrie": -1.2
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Huthi-Angriffe auf saudische Energieanlagen treiben Ölpreise an",
+          "reason": "Angriffe auf saudi-arabische Energieinfrastruktur und Tanker im Nahen Osten schüren erhebliche Sorgen vor Angebotsengpässen und führen zu steigenden Rohölnotierungen.",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5"
+        },
+        {
+          "sector": "Tech",
+          "title": "Google stellt effizientes KI-Modell Gemini Helium vor",
+          "reason": "Das Modell verspricht bis zu 30 Prozent Kostenersparnis bei Programmieraufgaben und unterstreicht die fortschreitende Monetarisierungs- und Effizienzwelle im KI-Sektor.",
+          "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "sector": "Krypto",
+          "title": "US-Börsenaufsicht SEC gewährt Erleichterungen für Aktien-Tokenisierung",
+          "reason": "Die Entscheidung für Bullish und Equiniti erleichtert den 24-Stunden-Handel digitalisierter Aktien und gilt als wichtiger Meilenstein für die Verschmelzung von Krypto und traditioneller Finanzwelt.",
+          "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
     }
   ]
 }
