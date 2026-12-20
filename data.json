@@ -869,6 +869,36 @@
           "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "scores": {
+        "tech": 1.1,
+        "rohstoffe": 2.3,
+        "waehrungen": 0.4,
+        "krypto": 3.4,
+        "industrie": 1.5
+      },
+      "top_news": [
+        {
+          "sector": "Krypto",
+          "title": "Bitcoin klettert über 47.000 Dollar – Krypto-Rallye vernichtet 313 Millionen Dollar an Leerverkäufen",
+          "reason": "Ein Kurssprung von sechs Prozent hat Hunderte Millionen Dollar an Short-Positionen liquidiert und das spekulative Momentum an den Digital-Asset-Märkten massiv verstärkt.",
+          "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+        },
+        {
+          "sector": "Rohstoffe",
+          "title": "Huthi-Rebellen attackieren saudi-arabische Kraftwerke und bedrohen Häfen",
+          "reason": "Erneute militärische Drohungen und Angriffe auf kritische saudische Energieinfrastruktur schüren Sorgen vor Versorgungsunterbrechungen und treiben die Risikoprämie am Ölmarkt.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5"
+        },
+        {
+          "sector": "Industrie",
+          "title": "US-Regierung plant Waffenlieferungen im Wert von fast 7 Milliarden Dollar an Israel",
+          "reason": "Das angekündigte massive Rüstungspaket stützt die Auftragsbücher des Verteidigungssektors, verdeutlicht jedoch auch die Verfestigung geopolitischer Brennpunkte.",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5"
+        }
+      ]
     }
   ]
 }
