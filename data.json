@@ -899,6 +899,36 @@
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5"
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "scores": {
+        "tech": -2.0,
+        "rohstoffe": 3.8,
+        "waehrungen": 0.2,
+        "krypto": -0.5,
+        "industrie": -2.2
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise steigen nach Drohnen- und Raketenangriffen im Nahen Osten",
+          "reason": "Angriffe auf Tankschiffe in der Straße von Hormus und Industrieanlagen in Saudi-Arabien schüren massive Sorgen vor Versorgungsengpässen und treiben die Energiepreise an.",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5"
+        },
+        {
+          "sector": "Tech",
+          "title": "US-Senat verabschiedet strengere Chip-Exportkontrollen nach Nvidia-Kontroverse",
+          "reason": "Neue Gesetzesinitiativen zur Beschränkung von Halbleiter- und KI-Exporten erhöhen den geopolitischen sowie regulatorischen Druck auf den Technologiesektor spürbar.",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        },
+        {
+          "sector": "Krypto",
+          "title": "US-Senat bestätigt neue Spitzenkräfte bei SEC und CFTC für Krypto-Aufsicht",
+          "reason": "Die Neubesetzung der wichtigsten US-Finanzaufsichtsbehörden stellt die Weichen für die zukünftige regulatorische Handhabung digitaler Vermögenswerte.",
+          "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
+        }
+      ]
     }
   ]
 }
