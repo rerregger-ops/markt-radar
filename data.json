@@ -929,6 +929,36 @@
           "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "scores": {
+        "tech": -0.8,
+        "rohstoffe": 0.5,
+        "waehrungen": -0.4,
+        "krypto": -1.8,
+        "industrie": -0.5
+      },
+      "top_news": [
+        {
+          "sector": "Tech",
+          "title": "US-Chip-Restriktionen belasten Wall Street trotz Intel-Erfolgen",
+          "reason": "Verschärfte US-Exportbeschränkungen für KI-Chips nach China drücken auf die Stimmung der Technologiemärkte und belasten führende Chiphersteller.",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5"
+        },
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise steigen durch Nahost-Spannungen und Schifffahrtsrisiken",
+          "reason": "Zunehmende geopolitische Reibungen im Nahen Osten schüren Sorgen vor Versorgungsunterbrechungen auf den Schifffahrtsrouten und treiben Rohöl nach oben.",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Krypto-Märkte unter Druck durch Verkäufe und makroökonomische Hürden",
+          "reason": "Ankündigungen institutioneller Abverkäufe wie durch Südkoreas Bitmax sowie makroökonomischer Druck dämpfen die Stimmung im Kryptosektor trotz Erholungsversuchen über 45.000 Dollar.",
+          "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
     }
   ]
 }
