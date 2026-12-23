@@ -959,6 +959,36 @@
           "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "scores": {
+        "tech": -2.2,
+        "rohstoffe": -1.0,
+        "waehrungen": 2.0,
+        "krypto": -2.5,
+        "industrie": 0.5
+      },
+      "top_news": [
+        {
+          "sector": "Tech",
+          "title": "US-Chip-Exportbeschränkungen schüren Zweifel am KI-Boom",
+          "reason": "Verschärfte US-Restriktionen für Halbleiterexporte belasten die Technologiemärkte und dämpfen die hohen Wachstumserwartungen im KI-Sektor.",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5"
+        },
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise geben nach Trumps Iran-Aussagen nach",
+          "reason": "Die Entspannung geopolitischer Risiken nach Trumps Erklärung, vorerst keine direkten Maßnahmen gegen den Iran zu planen, drückt die Rohölpreise spürbar.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5"
+        },
+        {
+          "sector": "Währungen",
+          "title": "US-Dollar verharrt nahe 21-Monats-Hoch vor Inflationsdaten",
+          "reason": "Vor der Veröffentlichung wichtiger US-Verbraucherpreisdaten bleibt der Greenback als sicherer Hafen gefragt, was globale Devisenmärkte in Atem hält.",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5"
+        }
+      ]
     }
   ]
 }
