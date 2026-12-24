@@ -989,6 +989,36 @@
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5"
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "scores": {
+        "tech": 1.6,
+        "rohstoffe": -2.1,
+        "waehrungen": 2.2,
+        "krypto": 1.0,
+        "industrie": 1.4
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise sinken um 3 Prozent nach Trumps Entwarnung zu Iran",
+          "reason": "Die geopolitische Risikoprämie bricht ein, da Trump unmittelbare militärische Aktionen gegen den Iran ausschloss, obwohl zuvor Angriffe auf Tanker gemeldet wurden.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5"
+        },
+        {
+          "sector": "Währungen",
+          "title": "US-Dollar erstarkt infolge solider US-Wirtschafts- und Inflationsdaten",
+          "reason": "Neue Daten zu US-Wachstum und Inflation schüren Erwartungen weiterer Fed-Zinserhöhungen, was den Dollar breitenwirksam aufwertet.",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "US-China-Handelsfrieden belebt Bitcoin und globale Märkte",
+          "reason": "Eine sechsmonatige Verlängerung des Zollabkommens mindert globale Handelsängste und verbessert die Risikofreude an den Krypto- und Aktienmärkten.",
+          "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
     }
   ]
 }
