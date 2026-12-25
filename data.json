@@ -1019,6 +1019,36 @@
           "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "scores": {
+        "tech": 1.8,
+        "rohstoffe": 1.2,
+        "waehrungen": 2.5,
+        "krypto": 1.5,
+        "industrie": 0.8
+      },
+      "top_news": [
+        {
+          "sector": "Währungen",
+          "title": "US-Dollar steuert dank Fed-Zinsaussichten auf bestes Jahr seit 2022 zu",
+          "reason": "Erwartungen an längerfristig stabile US-Leitzinsen stützen den Dollar nachhaltig gegenüber den wichtigsten Weltwährungen und bestimmen das Devisenumfeld zum Jahresende.",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Bitcoin-ETFs verzeichnen 282 Millionen Dollar Zuflüsse an Heiligabend",
+          "reason": "Die massiven Zuflüsse in US-Spot-ETFs haben den vorherigen Wochentrend von Abflüssen abrupt beendet und Bitcoin wieder an die psychologisch wichtige Marke von 50.000 Dollar herangeführt.",
+          "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise stabilisieren sich nach Entspannung der Nahost-Sorgen",
+          "reason": "Nachlassende geopolitische Risiken rund um den Iran beruhigen die Rohölmärkte und sichern den Rohstoffpreisen ein starkes Jahresplus von rund 40 Prozent.",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5"
+        }
+      ]
     }
   ]
 }
