@@ -1049,6 +1049,36 @@
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5"
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "scores": {
+        "tech": -0.5,
+        "rohstoffe": 0.8,
+        "waehrungen": -0.4,
+        "krypto": -3.2,
+        "industrie": -1.0
+      },
+      "top_news": [
+        {
+          "sector": "Krypto",
+          "title": "Coinbase meldet Exploit über 80 Millionen Dollar durch Buchungsfehler",
+          "reason": "Ein gravierender Sicherheitsvorfall bei einer führenden Handelsplattform schwächt das Vertrauen der Anleger nachhaltig und belastet den gesamten Kryptosektor.",
+          "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+        },
+        {
+          "sector": "Rohstoffe",
+          "title": "Angriff auf Frachtschiff im jemenitischen Hafen Ras Isa",
+          "reason": "Neue militärische Zwischenfälle an zentralen Schifffahrts- und Ölumschlagrouten erhöhen die geopolitische Risikoprämie für Energieträger und Transportketten.",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5"
+        },
+        {
+          "sector": "Währungen",
+          "title": "Chinas Zentralbank verspricht Maßnahmen zur Finanzmarktstabilität",
+          "reason": "Die Zusicherung der Notenbank dient der Vermeidung von Währungsturbulenzen und soll den Yuan gegen anhaltenden Druck durch restriktive US-Zinserwartungen absichern.",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5"
+        }
+      ]
     }
   ]
 }
