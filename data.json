@@ -1079,6 +1079,36 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5"
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "scores": {
+        "tech": 1.8,
+        "rohstoffe": 2.2,
+        "waehrungen": -0.5,
+        "krypto": -2.4,
+        "industrie": -1.3
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Anglo American Kupfermine in Chile bleibt gerichtlich geschlossen",
+          "reason": "Die Verlängerung der Minenschließung droht das weltweite Kupferangebot spürbar zu verknappen und stützt damit die Rohstoffpreise.",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5"
+        },
+        {
+          "sector": "Tech",
+          "title": "SK Hynix startet Serienproduktion von HBM4E-KI-Speicherchips",
+          "reason": "Der Start der neuen Speichergeneration facht den Wettbewerb mit Samsung im boomenden KI-Hardwaremarkt weiter an.",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Hackerangriff auf Coinbase führt zu Diebstahl von Firmenkapital",
+          "reason": "Die Ausnutzung einer Sicherheitslücke bei der führenden Krypto-Börse Coinbase belastet das Vertrauen der Anleger in die institutionelle Sicherheit.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5"
+        }
+      ]
     }
   ]
 }
