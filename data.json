@@ -1109,6 +1109,36 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5"
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "scores": {
+        "tech": -2.0,
+        "rohstoffe": 1.5,
+        "waehrungen": 2.0,
+        "krypto": -2.5,
+        "industrie": -3.0
+      },
+      "top_news": [
+        {
+          "sector": "Währungen",
+          "title": "US-Militärschlag gegen Kuba treibt den US-Dollar als sicheren Hafen",
+          "reason": "Die geopolitische Eskalation und Sorgen im Chipsektor lösen eine Flucht in den Dollar aus, während Schwellenländerwährungen spürbar unter Druck geraten.",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
+        },
+        {
+          "sector": "Industrie",
+          "title": "Trump droht mit 50 Prozent Zoll auf kanadische Autos und Komponenten",
+          "reason": "Die drohenden Neujahrszölle belasten den Automobilsektor schwer und drohen die nordamerikanischen Fertigungslieferketten empfindlich zu stören.",
+          "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Kuba-Konflikt und Mt.-Gox-Bewegungen trüben Bitcoin-Aussichten",
+          "reason": "Geopolitische Unsicherheit kombiniert mit massiven Krypto-Transfers belasten die Marktstimmung, während Strategy seine Bitcoin-Käufe vorerst pausiert hat.",
+          "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
     }
   ]
 }
