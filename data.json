@@ -1139,6 +1139,36 @@
           "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "scores": {
+        "tech": 0.4,
+        "rohstoffe": 0.9,
+        "waehrungen": 0.2,
+        "krypto": -2.3,
+        "industrie": -0.7
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise trotz Angriffen auf Tanker in der Straße von Hormus stabil",
+          "reason": "Erneute Zwischenfälle auf der wichtigsten maritimen Öltransportroute schüren Versorgungsängste und halten die Energiemärkte trotz vorerst stabiler Notierungen in erhöhter Alarmbereitschaft.",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Rekordhohe Kapitalabflüsse bei Bitcoin belasten Marktstimmung",
+          "reason": "Ein deutlicher Rückgang der realisierten Marktkapitalisierung und anhaltende Verlagsverkäufe signalisieren anhaltende Risikoaversion und bremsen jüngste Kurserholungen im Krypto-Sektor.",
+          "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "sector": "Währungen",
+          "title": "US-Dollar konsolidiert nach geopolitischer Rallye",
+          "reason": "Anleger verarbeiten die jüngsten US-Angriffe auf Kuba und wägen geopolitische Risiken ab, während der Dollar nach vorangegangenen Gewinnen vorübergehend eine Pause einlegt.",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5"
+        }
+      ]
     }
   ]
 }
