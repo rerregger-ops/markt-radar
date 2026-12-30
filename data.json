@@ -1169,6 +1169,36 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5"
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "scores": {
+        "tech": 3.5,
+        "rohstoffe": 0.2,
+        "waehrungen": 2.1,
+        "krypto": -1.8,
+        "industrie": -0.6
+      },
+      "top_news": [
+        {
+          "sector": "Tech",
+          "title": "Oracle plant 16-Milliarden-Dollar-Kredit für KI-Chips von OpenAI",
+          "reason": "Der massive Finanzierungsplan zur Beschaffung von Spezialchips unterstreicht die unvermindert aggressive Investitionswelle im globalen KI- und Halbleitersektor.",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5"
+        },
+        {
+          "sector": "Währungen",
+          "title": "US-Dollar markiert 22-Monats-Hoch vor Veröffentlichung des Fed-Protokolls",
+          "reason": "Die Zins- und Inflationserwartungen stärken die US-Währung massiv, was weltweite Devisenmärkte bewegt und Rohstoffpreise wie Gold deckelt.",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Südkorea blockiert 11,3 Milliarden Dollar schwere Übernahme von Upbit-Betreiber",
+          "reason": "Die regulatorische Blockade des Mega-Deals durch Seoul bremst die institutionelle Konsolidierung und dämpft das Marktsentiment im asiatischen Krypto-Sektor.",
+          "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent"
+        }
+      ]
     }
   ]
 }
