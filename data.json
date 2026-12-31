@@ -1199,6 +1199,36 @@
           "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent"
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "scores": {
+        "tech": -0.5,
+        "rohstoffe": 3.8,
+        "waehrungen": 0.5,
+        "krypto": 1.2,
+        "industrie": -1.5
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreise steigen kräftig nach Berichten über mögliche US-Militärschläge gegen Iran",
+          "reason": "Die Zuspitzung des Nahost-Konflikts und Berichte über Minenvorfälle in der Straße von Hormus schüren akute Ängste vor Versorgungsunterbrechungen und lassen die Ölpreise um 6 % ansteigen.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
+        },
+        {
+          "sector": "Industrie",
+          "title": "Trumps Importzölle auf raffiniertes Kupfer treiben Rohstoffaktien",
+          "reason": "Die Einführung neuer US-Zölle auf Kupferimporte stärkt heimische Bergbaukonzerne, droht jedoch gleichzeitig die Kosten für die globale Fertigungs- und Verarbeitungsindustrie in die Höhe zu treiben.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Bitcoin erholt sich zum Jahresende über die Marke von 51.000 US-Dollar",
+          "reason": "Trotz verhaltener Netzwerkaktivität und historisch hoher jährlicher ETF-Abflüsse sorgt eine späte Kurserholung bei Bitcoin und Privacy-Coins für kurzfristig positive Stimmung am Kryptomarkt.",
+          "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+        }
+      ]
     }
   ]
 }
