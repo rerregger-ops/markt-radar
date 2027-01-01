@@ -1229,6 +1229,36 @@
           "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "scores": {
+        "tech": 0.5,
+        "rohstoffe": 3.8,
+        "waehrungen": 2.5,
+        "krypto": -3.8,
+        "industrie": -0.5
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "Ölpreis klettert um 7 % durch geopolitische Spannungen mit dem Iran",
+          "reason": "Mögliche neue US-Militärschläge gegen den Iran treiben die Ölpreise massiv in die Höhe und verstärken globale Inflationssorgen.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
+        },
+        {
+          "sector": "Währungen",
+          "title": "US-Dollar beendet Rekordjahr, Händler erwarten bis Juni drei Zinserhöhungen",
+          "reason": "Wieder anziehende Inflationserwartungen stärken den Dollar, während Schwellenländerwährungen wie die indische Rupie unter Druck geraten.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Bitcoin rutscht unter 50.000 Dollar und US-ETFs verbuchen Rekordabflüsse",
+          "reason": "Makroökonomischer Zinssorgen-Druck und über 7,3 Milliarden Dollar an ETF-Kapitalabflüssen belasten den Kryptosektor zum Jahreswechsel schwer.",
+          "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
     }
   ]
 }
