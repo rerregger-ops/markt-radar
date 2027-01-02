@@ -1259,6 +1259,36 @@
           "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "scores": {
+        "tech": -1.8,
+        "rohstoffe": 3.8,
+        "waehrungen": -0.5,
+        "krypto": -3.5,
+        "industrie": -3.0
+      },
+      "top_news": [
+        {
+          "sector": "Rohstoffe",
+          "title": "USA stoppen Geleitschutz in Straße von Hormus – Ölpreise unter Aufwärtsdruck",
+          "reason": "Die Unterbrechung des militärischen Geleitschutzes in der zentralen Energietransportroute schürt massive Versorgungsängste und treibt die weltweiten Ölpreise sprunghaft nach oben.",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5"
+        },
+        {
+          "sector": "Industrie",
+          "title": "Eskalation im Nahen Osten stürzt Luftfahrt und Logistik ins Chaos",
+          "reason": "Großflächige Luftraumsperren und Flugausfälle nach den Militärschlägen belasten die internationale Transport- und Tourismusindustrie erheblich.",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5"
+        },
+        {
+          "sector": "Krypto",
+          "title": "Bitcoin bricht nach US-Angriffen auf Iran auf 47.000 Dollar ein",
+          "reason": "Die massive geopolitische Eskalation sorgt für eine weltweite Risk-off-Stimmung an den Märkten und führt zu schweren Abverkäufen bei digitalen Vermögenswerten.",
+          "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"
+        }
+      ]
     }
   ]
 }
